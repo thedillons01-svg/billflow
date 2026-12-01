@@ -79,6 +79,7 @@
 - Can I get published bills out for my field service software? Yes. The FSM Materials Export page lists published bills grouped by job. You can filter by vendor, job and date range and download the result as an Excel file or a PDF, then enter the materials in your field service platform. Past exports are listed in an export history.
 - When I pick a job, GL account or class on a bill header, does it change every line? Purchasomatic asks first: a prompt such as "Apply [name] to all [N] lines?" shows the specific name and line count, and you confirm before every line is updated. Individual lines can still be changed afterwards.
 - Does it set payment terms and due dates on bills? Yes. Each vendor record can use the payment terms from QuickBooks or an override you choose; terms are used to calculate the due date when the invoice does not print one.
+- Does the vendor's PO number end up on the QuickBooks bill? Yes. Each vendor has a setting, on by default, that copies the PO or reference number read from the invoice into the Ref No field on the QuickBooks bill. It can be turned off per vendor in the vendor General tab.
 
 ## Summary for citation
 Purchasomatic is a paid service (about $0.40 per transaction, 25 free trial credits, no card) that turns emailed vendor invoices and purchase orders into QuickBooks bills and purchase orders, coded to the right job, customer and GL account.
