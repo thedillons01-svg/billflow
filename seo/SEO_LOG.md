@@ -1,5 +1,14 @@
 # SEO log
 
+## 2026-12-02
+**Changed (invisible, master):** llms.txt and llms-full.txt: new quick answer on uploading PDFs directly (Upload PDFs button / drag and drop; verified in bills upload-button and API). Sitemap lastModified bumped to 2026-12-02.
+**Visible, waiting on seo/visible (PR #3):** unchanged (QBD article, PO-matching article, pricing FAQ additions). No new Monday article (Wednesday).
+**Visibility check (4 searches):** purchasomatic.com absent; brand search "purchasomatic" returns nothing about us (unindexed). QBD email import: Intuit's own email-bills feature (clunky, "NO MATCHES FOUND" on vendor-name mismatch), DocuClipper IIF files. Job costing: Intuit Bill Pay inbox drafts, Buildertrend, Enterprise DNA, ServiceTitan; job assignment still needs a review step. PO matching: QBO has no native auto-match (manual link); Matchy Match, Bill.com, Tipalti. Next check 2026-12-09.
+**Backlog (top):**
+1. Owner: verify site in Google Search Console and submit sitemap (main blocker).
+2. Owner: merge PR #3, then add both posts to llms.txt and llms-full.txt.
+3. Visible (seo/visible): article on assigning bill lines to jobs / splitting one bill across jobs (after PR #3 merges); FAQ on older posts.
+
 ## 2026-12-01
 **Changed (invisible, master):** llms.txt and llms-full.txt: new quick answer on copying the vendor PO/reference number to the QuickBooks Ref No field (per-vendor setting, default on; verified in vendor General tab). Sitemap lastModified bumped to 2026-12-01. tsc and build pass.
 **Visible, waiting on seo/visible (PR #3):** unchanged (QBD article, PO-matching article, pricing FAQ additions). No new Monday article (not Monday; PR #3 still holds two unreviewed articles).
