@@ -1,5 +1,14 @@
 # SEO log
 
+## 2026-12-03
+**Changed (invisible, master):** llms.txt and llms-full.txt: new quick answer on class tracking (optional, off by default; Class field per line; assigned by vendor or customer; verified in settings/classes code). Sitemap lastModified bumped to 2026-12-03. tsc and build pass.
+**Visible, waiting on seo/visible (PR #3):** unchanged (QBD article, PO-matching article, pricing FAQ additions). No new article (Thursday).
+**Visibility check:** not due (next 2026-12-09).
+**Backlog (top):**
+1. Owner: verify site in Google Search Console and submit sitemap (main blocker).
+2. Owner: merge PR #3, then add both posts to llms.txt and llms-full.txt.
+3. Visible (seo/visible): article on assigning bill lines to jobs / splitting one bill across jobs (after PR #3 merges); FAQ on older posts.
+
 ## 2026-12-02
 **Changed (invisible, master):** llms.txt and llms-full.txt: new quick answer on uploading PDFs directly (Upload PDFs button / drag and drop; verified in bills upload-button and API). Sitemap lastModified bumped to 2026-12-02.
 **Visible, waiting on seo/visible (PR #3):** unchanged (QBD article, PO-matching article, pricing FAQ additions). No new Monday article (Wednesday).

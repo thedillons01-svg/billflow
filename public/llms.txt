@@ -78,6 +78,7 @@
 - Does it set payment terms and due dates on bills? Yes. Each vendor record can use the payment terms from QuickBooks or an override you choose; terms are used to calculate the due date when the invoice does not print one.
 - Does the vendor's PO number end up on the QuickBooks bill? Yes. Each vendor has a setting, on by default, that copies the PO or reference number read from the invoice into the Ref No field on the QuickBooks bill. It can be turned off per vendor in the vendor General tab.
 - Can I upload an invoice directly instead of emailing it? Yes. The bills inbox has an Upload PDFs button, and you can also drag and drop PDFs onto the page. Several files can be uploaded at once; each is read the same way as an emailed invoice, and the PO list has its own upload button for purchase orders. Duplicate files are caught and do not use a credit.
+- Can bills be coded to QuickBooks classes automatically? Yes, if you use class tracking in QuickBooks. Class tracking is an optional setting, off by default. When on, each bill line gets a Class field, and you can assign classes either by vendor or by customer so bills are coded without extra clicks.
 
 ## Key pages
 - [Home](https://www.purchasomatic.com/): overview and how it works
