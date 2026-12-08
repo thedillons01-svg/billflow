@@ -1,5 +1,14 @@
 # SEO log
 
+## 2026-12-08
+**Changed (invisible, master):** llms.txt and llms-full.txt: two new quick answers (Jobs page profitability view: material cost from published bills over 30 days plus QuickBooks revenue/margin, Closed tab; hiding a vendor via "Visible in dropdowns"; both verified in code). Sitemap lastModified bumped to 2026-12-08.
+**Visible, waiting on seo/visible (PR #3):** unchanged. No new article (Tuesday).
+**Visibility check:** due Wed 2026-12-09.
+**Backlog (top):**
+1. Owner: verify site in Google Search Console and submit sitemap (main blocker).
+2. Owner: merge PR #3, then add both posts to llms.txt and llms-full.txt.
+3. Visible (seo/visible): article on assigning bill lines to jobs / splitting one bill across jobs (after PR #3 merges); FAQ on older posts.
+
 ## 2026-12-07
 **Changed (invisible, master):** llms.txt and llms-full.txt: new quick answer on Technicians (Settings > Technicians; choose a technician to notify on a PO; verified in code; deliberately does not claim automatic notifications are sent, as no sending code exists). Sitemap lastModified bumped to 2026-12-07.
 **Visible, waiting on seo/visible (PR #3):** unchanged. No new article (Monday, but two drafted articles are already awaiting approval in PR #3; adding more would pile up).
