@@ -1,5 +1,14 @@
 # SEO log
 
+## 2026-12-09
+**Changed (invisible, master):** llms.txt and llms-full.txt: new quick answer for non-trade businesses and bookkeepers (matches the product positioning; job matching optional). Sitemap lastModified bumped to 2026-12-09.
+**Visible, waiting on seo/visible (PR #3):** unchanged. No new article (Wednesday).
+**Visibility check (5 searches, 2026-12-09):** purchasomatic.com absent everywhere; brand search "purchasomatic" returns nothing about us (still unindexed; Search Console verification remains the blocker). QBD invoice import: Intuit community threads, IIF-file tools (DocuClipper). Job costing from vendor bills: Intuit pages, Buildertrend, Enterprise DNA trades invoice-entry guide, ServiceTitan; no tool found that fully automates job allocation without review. PO matching: QBO has no automatic invoice-to-PO matching; Matchy Match, ApprovalMax, Tipalti, Bill.com rank. Email invoice OCR with line items: Intuit's own AI bill capture, DocuClipper, n8n/Zapier workflows. Gap: our QBD and PO-matching articles are in PR #3, unmerged, so nothing of ours can rank for these. Next check 2026-12-16.
+**Backlog (top):**
+1. Owner: verify site in Google Search Console and submit sitemap (main blocker).
+2. Owner: merge PR #3, then add both posts to llms.txt and llms-full.txt.
+3. Visible (seo/visible): article on assigning bill lines to jobs / splitting one bill across jobs (after PR #3 merges); FAQ on older posts.
+
 ## 2026-12-08
 **Changed (invisible, master):** llms.txt and llms-full.txt: two new quick answers (Jobs page profitability view: material cost from published bills over 30 days plus QuickBooks revenue/margin, Closed tab; hiding a vendor via "Visible in dropdowns"; both verified in code). Sitemap lastModified bumped to 2026-12-08.
 **Visible, waiting on seo/visible (PR #3):** unchanged. No new article (Tuesday).

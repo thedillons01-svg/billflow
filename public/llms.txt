@@ -83,6 +83,7 @@
 - Can I record which technician a purchase order is for? Yes. Settings has a Technicians page where you add your technicians (name and phone). On a purchase order you can then choose the technician to notify when the parts arrive at the office, so the person who ordered them is recorded with the PO and shown to whoever does the receiving.
 - Can I see which jobs are making money? Yes. The Jobs page lists your QuickBooks jobs with material cost from published Purchasomatic bills coded to each job over the last 30 days, alongside revenue and margin pulled from QuickBooks when available. Jobs that are closed in QuickBooks move to a Closed tab. Material cost only reflects bills processed through Purchasomatic.
 - Can I hide a vendor I no longer use? Yes. Each vendor record has a "Visible in dropdowns" setting. Turning it off hides the vendor from vendor dropdowns without deleting it, and bills already assigned to that vendor are unaffected.
+- Can a business that isn't a trade or contractor use it? Yes. Any business that wants vendor invoices and purchase orders entered into QuickBooks Online or QuickBooks Desktop without retyping can use it. Job matching is optional, so invoice capture works on its own, and bookkeepers can use it for the clients they keep books for.
 
 ## Key pages
 - [Home](https://www.purchasomatic.com/): overview and how it works
