@@ -1,5 +1,14 @@
 # SEO log
 
+## 2026-12-10
+**Changed (invisible, master):** llms.txt and llms-full.txt: new quick answer on emailed attachment types (PDF, JPG/PNG/TIFF/WEBP, XLS/XLSX, TXT/CSV are converted to PDF and read; other types notified, no credit; the in-app upload button is PDF-only). Verified in src/lib/converters/to-pdf.ts and the email webhook. Sitemap lastModified bumped to 2026-12-10.
+**Visible, waiting on seo/visible (PR #3):** unchanged. No new article (Thursday). Visibility check next due 2026-12-16.
+**Checks:** tsc and next build pass on master.
+**Backlog (top):**
+1. Owner: verify site in Google Search Console and submit sitemap (main blocker).
+2. Owner: merge PR #3, then add both posts to llms.txt and llms-full.txt.
+3. Visible (seo/visible): article on assigning bill lines to jobs / splitting one bill across jobs (after PR #3 merges); FAQ on older posts.
+
 ## 2026-12-09
 **Changed (invisible, master):** llms.txt and llms-full.txt: new quick answer for non-trade businesses and bookkeepers (matches the product positioning; job matching optional). Sitemap lastModified bumped to 2026-12-09.
 **Visible, waiting on seo/visible (PR #3):** unchanged. No new article (Wednesday).
