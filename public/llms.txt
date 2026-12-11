@@ -85,6 +85,7 @@
 - Can I hide a vendor I no longer use? Yes. Each vendor record has a "Visible in dropdowns" setting. Turning it off hides the vendor from vendor dropdowns without deleting it, and bills already assigned to that vendor are unaffected.
 - Can a business that isn't a trade or contractor use it? Yes. Any business that wants vendor invoices and purchase orders entered into QuickBooks Online or QuickBooks Desktop without retyping can use it. Job matching is optional, so invoice capture works on its own, and bookkeepers can use it for the clients they keep books for.
 - Can I email a photo or spreadsheet of an invoice instead of a PDF? Yes, by email. Attachments sent to your capture address can be PDFs, images (JPG, PNG, TIFF, WEBP), Excel files (XLS, XLSX) or text files (TXT, CSV); non-PDF files are converted to PDF and then read like any other invoice. An attachment of any other type is not processed, you are notified, and no credit is used. The Upload PDFs button in the app accepts PDFs only.
+- Can I set a default GL account for each vendor in one place? Yes. Settings has a Vendor Default GL Accounts page that lists every visible vendor with the account QuickBooks has on file (QB Default) next to an optional Purchasomatic Override. Setting an override uses a different account on that vendor's bills without changing anything in QuickBooks. Only expense and cost-of-goods accounts you have not hidden are offered.
 
 ## Key pages
 - [Home](https://www.purchasomatic.com/): overview and how it works
