@@ -1,5 +1,13 @@
 # SEO log
 
+## 2026-12-14
+**Changed (invisible, master):** llms.txt and llms-full.txt: new quick answer on running out of credits (email not processed, owner notified, no charge; subscribers billed for overages; verified in the email webhook). Sitemap lastModified bumped to 2026-12-14.
+**Visible, waiting on seo/visible (PR #3):** unchanged. No new article (two posts already awaiting approval). Visibility check next due 2026-12-16.
+**Backlog (top):**
+1. Owner: verify site in Google Search Console and submit sitemap (main blocker).
+2. Owner: merge PR #3, then add both posts to llms.txt and llms-full.txt.
+3. Visible (seo/visible): article on assigning bill lines to jobs / splitting one bill across jobs (after PR #3 merges); FAQ on older posts.
+
 ## 2026-12-11
 **Changed (invisible, master):** llms.txt and llms-full.txt: new quick answer on the Vendor Default GL Accounts settings page (QB Default vs Purchasomatic Override; expense/COGS accounts, hidden ones excluded; verified in settings/vendor-gl code). Sitemap lastModified bumped to 2026-12-11.
 **Visible, waiting on seo/visible (PR #3):** unchanged. No new article (Friday). Visibility check next due 2026-12-16.
