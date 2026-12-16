@@ -1,5 +1,14 @@
 # SEO log
 
+## 2026-12-16
+**Changed (invisible, master):** llms.txt and llms-full.txt: new quick answer on vendor credit memos (flagged on first processing by negative total or credit memo/note/vendor credit wording; pushed to QuickBooks Online as a vendor credit; verified in src/lib/ocr/process.ts and src/lib/quickbooks/push.ts; QBD behavior not claimed). Sitemap lastModified bumped to 2026-12-16.
+**Visible, waiting on seo/visible (PR #3):** unchanged. No new article (Wednesday).
+**Visibility check (2 searches, 2026-12-16):** purchasomatic.com absent for "automatically import vendor bills into QuickBooks from email PDF invoices" (Intuit native AP automation, DocuClipper, Zapier/n8n templates, Payable rank). Brand search "purchasomatic" returns nothing about us (still unindexed; Search Console verification remains the blocker).
+**Backlog (top):**
+1. Owner: verify site in Google Search Console and submit sitemap (main blocker).
+2. Owner: merge PR #3, then add both posts to llms.txt and llms-full.txt.
+3. Visible (seo/visible): article on assigning bill lines to jobs / splitting one bill across jobs (after PR #3 merges); FAQ on older posts.
+
 ## 2026-12-15
 **Changed (invisible, master):** llms.txt and llms-full.txt: new quick answer that QuickBooks does not need to be connected to try Purchasomatic, and what the three setup steps ask for (verified in onboarding form code). Sitemap lastModified bumped to 2026-12-15.
 **Visible, waiting on seo/visible (PR #3):** unchanged. No new article (Tuesday). Visibility check next due 2026-12-16.
