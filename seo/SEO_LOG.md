@@ -1,5 +1,13 @@
 # SEO log
 
+## 2026-12-17
+**Changed (invisible, master):** llms.txt and llms-full.txt: two new quick answers (new/unrecognized vendor senders and the auto-create vendors setting; auto-close inactive jobs and job tagging level; both verified in settings page code). Sitemap lastModified bumped to 2026-12-17.
+**Visible, waiting on seo/visible (PR #3):** unchanged. No new article (Thursday). Visibility check next due 2026-12-23.
+**Backlog (top):**
+1. Owner: verify site in Google Search Console and submit sitemap (main blocker).
+2. Owner: merge PR #3, then add both posts to llms.txt and llms-full.txt.
+3. Visible (seo/visible): article on assigning bill lines to jobs / splitting one bill across jobs (after PR #3 merges); FAQ on older posts.
+
 ## 2026-12-16
 **Changed (invisible, master):** llms.txt and llms-full.txt: new quick answer on vendor credit memos (flagged on first processing by negative total or credit memo/note/vendor credit wording; pushed to QuickBooks Online as a vendor credit; verified in src/lib/ocr/process.ts and src/lib/quickbooks/push.ts; QBD behavior not claimed). Sitemap lastModified bumped to 2026-12-16.
 **Visible, waiting on seo/visible (PR #3):** unchanged. No new article (Wednesday).
