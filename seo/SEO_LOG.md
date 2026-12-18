@@ -1,5 +1,13 @@
 # SEO log
 
+## 2026-12-18
+**Changed (invisible, master):** llms.txt and llms-full.txt: two new quick answers (custom capture address prefix: lowercase letters/numbers/hyphens, max 30, unique, changing breaks forwarding rules; QBO Sync Now button and 4-hour stale-data warning; both verified in settings page and actions code). Sitemap lastModified bumped to 2026-12-18. tsc and build pass.
+**Visible, waiting on seo/visible (PR #3):** unchanged. No new article (Friday). Visibility check next due 2026-12-23.
+**Backlog (top):**
+1. Owner: verify site in Google Search Console and submit sitemap (main blocker).
+2. Owner: merge PR #3, then add both posts to llms.txt and llms-full.txt.
+3. Visible (seo/visible): article on assigning bill lines to jobs / splitting one bill across jobs (after PR #3 merges); FAQ on older posts.
+
 ## 2026-12-17
 **Changed (invisible, master):** llms.txt and llms-full.txt: two new quick answers (new/unrecognized vendor senders and the auto-create vendors setting; auto-close inactive jobs and job tagging level; both verified in settings page code). Sitemap lastModified bumped to 2026-12-17.
 **Visible, waiting on seo/visible (PR #3):** unchanged. No new article (Thursday). Visibility check next due 2026-12-23.
