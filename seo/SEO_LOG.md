@@ -1,5 +1,14 @@
 # SEO log
 
+## 2026-12-23
+**Changed (invisible, master):** llms.txt and llms-full.txt: trash quick answer expanded (bills and POs, 30-day recovery, days-left count, Restore / Delete permanently; verified in trash page and actions). Sitemap lastModified bumped to 2026-12-23.
+**Visible, waiting on seo/visible (PR #3):** unchanged. No new article (Wednesday).
+**Visibility check (2026-12-23, 3 searches):** Brand search "purchasomatic" now returns purchasomatic.com home, /terms and /help (site is indexed). Non-brand "import vendor invoices into QuickBooks Desktop from email PDF" and "match purchase orders to vendor bills QuickBooks flag price mismatch": we are absent (DocuClipper, Lido, InvoicesOCR, EzzyBills, AutoPayables, Intuit support rank). Note: Intuit's own QBD page says Desktop can receive emailed bills with one bill per page; our QBD article should be honest about that. Also noted: the GitHub repo thedillons01-svg/billflow appears in brand search results (appears public).
+**Backlog (top):**
+1. Owner: verify site in Google Search Console and submit sitemap (still useful now that indexing has started).
+2. Owner: merge PR #3, then add both posts to llms.txt and llms-full.txt.
+3. Owner: confirm whether the billflow GitHub repo is meant to be public.
+
 ## 2026-12-22
 **Changed (invisible, master):** llms.txt and llms-full.txt: new quick answer on recording partial deliveries on the receiving screen (per-line quantity, Receive All, line and delivery notes, automatic PO status; verified in receiving-form.tsx and receiving actions.ts). Sitemap lastModified bumped to 2026-12-22.
 **Visible, waiting on seo/visible (PR #3):** unchanged. No new article (Tuesday). Visibility check due 2026-12-23.
