@@ -1,5 +1,14 @@
 # SEO log
 
+## 2026-12-24
+**Changed (invisible, master):** llms.txt and llms-full.txt: new quick answer on top-ups (50 credits for $20, 100 for $40, about $0.40/credit; credits roll over and do not expire; verified in src/lib/stripe/client.ts and billing page). Sitemap lastModified bumped to 2026-12-24.
+**FOUND (visible, needs fix on seo/visible):** src/app/pricing/page.tsx FAQ and src/app/page.tsx line ~598 say top-ups are $0.38/credit, but the billing code sells top-ups at $0.40 (50 for $20, 100 for $40). Pages overstate the discount; owner should decide whether to fix copy or the bundles.
+**Visible, waiting on seo/visible (PR #3):** unchanged otherwise. No new article (Thursday).
+**Backlog (top):**
+1. Owner: verify site in Google Search Console and submit sitemap.
+2. Owner: merge PR #3, then add both posts to llms.txt and llms-full.txt.
+3. Owner: resolve $0.38 vs $0.40 top-up price mismatch on pricing FAQ and home page.
+
 ## 2026-12-23
 **Changed (invisible, master):** llms.txt and llms-full.txt: trash quick answer expanded (bills and POs, 30-day recovery, days-left count, Restore / Delete permanently; verified in trash page and actions). Sitemap lastModified bumped to 2026-12-23.
 **Visible, waiting on seo/visible (PR #3):** unchanged. No new article (Wednesday).
