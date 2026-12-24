@@ -595,7 +595,7 @@ function Pricing() {
             1 credit per invoice or PO · Credits roll over · No charge for duplicates or reprocessing
           </p>
           <p style={{ fontSize: 13, color: '#9CA3AF', marginTop: 4 }}>
-            Need more mid-month? Top up at $0.38 / credit. Cancel any time.
+            Need more mid-month? Top up with 50 credits for $20 or 100 for $40. Cancel any time.
           </p>
         </div>
       </div>

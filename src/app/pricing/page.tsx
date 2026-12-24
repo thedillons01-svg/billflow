@@ -62,7 +62,7 @@ const FAQS = [
   },
   {
     q: 'What if I need more credits mid-month?',
-    a: 'You can top up at any time at $0.38 per credit. Top-ups are available from your account billing page.',
+    a: 'You can top up at any time with a one-time bundle: 50 credits for $20 or 100 credits for $40 ($0.40 per credit). Top-ups are available from your account billing page.',
   },
   {
     q: 'Is there a free trial?',
