@@ -1,5 +1,13 @@
 # SEO log
 
+## 2026-12-25
+**Changed (invisible, master):** llms.txt and llms-full.txt: new quick answer on the bill review screen (PDF beside the form, invoice total vs line-items sum with difference shown, Ready only when vendor, GL accounts and totals are set; verified in bill-review-form.tsx). Sitemap lastModified bumped to 2026-12-25.
+**Visible, waiting on seo/visible (PR #3):** unchanged; branch already contains the $0.40 top-up copy fix. No new article (Friday).
+**Backlog (top):**
+1. Owner: verify site in Google Search Console and submit sitemap.
+2. Owner: merge PR #3, then add both posts to llms.txt and llms-full.txt.
+3. Visible (seo/visible, after PR #3 merges): FAQ on older posts; article on splitting a bill across jobs.
+
 ## 2026-12-24
 **Changed (invisible, master):** llms.txt and llms-full.txt: new quick answer on top-ups (50 credits for $20, 100 for $40, about $0.40/credit; credits roll over and do not expire; verified in src/lib/stripe/client.ts and billing page). Sitemap lastModified bumped to 2026-12-24.
 **FOUND (visible, needs fix on seo/visible):** src/app/pricing/page.tsx FAQ and src/app/page.tsx line ~598 say top-ups are $0.38/credit, but the billing code sells top-ups at $0.40 (50 for $20, 100 for $40). Pages overstate the discount; owner should decide whether to fix copy or the bundles.
