@@ -1,5 +1,13 @@
 # SEO log
 
+## 2026-12-29
+**Changed (invisible, master):** llms.txt and llms-full.txt: new quick answer on bulk actions in the bills inbox (Mark Ready, Publish to QB, Find Job Match, Delete; verified in bills-list.tsx and bulk-actions.ts). Sitemap lastModified bumped to 2026-12-29. tsc and build pass.
+**Visible, waiting on seo/visible (PR #3):** unchanged. No new article (Tuesday). Visibility check due 2026-12-30.
+**Backlog (top):**
+1. Owner: verify site in Google Search Console and submit sitemap.
+2. Owner: merge PR #3, then add both posts to llms.txt and llms-full.txt.
+3. Visible (seo/visible, after PR #3 merges): FAQ on older posts; article on splitting a bill across jobs.
+
 ## 2026-12-28
 **Changed (invisible, master):** llms.txt and llms-full.txt: new quick answer on re-running job matching for purchase orders (Recalculate jobs link on Purchase Orders page, shows matched/cleared counts; verified in recalculateAllPOJobs). Sitemap lastModified bumped to 2026-12-28. tsc and build pass.
 **Visible, waiting on seo/visible (PR #3):** unchanged. No new Monday article: two drafted articles are still awaiting approval in PR #3. Visibility check due 2026-12-30.
