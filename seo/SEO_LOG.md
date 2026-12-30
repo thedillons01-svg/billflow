@@ -1,5 +1,14 @@
 # SEO log
 
+## 2026-12-30
+**Changed (invisible, master):** llms.txt and llms-full.txt: new quick answer on the notification bell (red unread-error badge, notification list, mark read on click, copy and "Report this problem" email; verified in notification-bell.tsx and dashboard layout). Sitemap lastModified bumped to 2026-12-30.
+**Visible, waiting on seo/visible (PR #3):** unchanged. No new article (Wednesday).
+**Visibility check (2026-12-30, 2 searches):** purchasomatic.com absent for "automate job costing materials from vendor invoices QuickBooks" (Intuit pages, Buildertrend, Enterprise DNA, ServiceTitan rank) and for "capture vendor bills from email into QuickBooks Online" (Intuit native email capture, DocuClipper, Payable Gmail add-on, Zapier). Gap: our posts are stuck in unmerged PR #3. Next check 2027-01-06.
+**Backlog (top):**
+1. Owner: verify site in Google Search Console and submit sitemap.
+2. Owner: merge PR #3, then add both posts to llms.txt and llms-full.txt.
+3. Visible (seo/visible, after PR #3 merges): FAQ on older posts; article on splitting a bill across jobs.
+
 ## 2026-12-29
 **Changed (invisible, master):** llms.txt and llms-full.txt: new quick answer on bulk actions in the bills inbox (Mark Ready, Publish to QB, Find Job Match, Delete; verified in bills-list.tsx and bulk-actions.ts). Sitemap lastModified bumped to 2026-12-29. tsc and build pass.
 **Visible, waiting on seo/visible (PR #3):** unchanged. No new article (Tuesday). Visibility check due 2026-12-30.
