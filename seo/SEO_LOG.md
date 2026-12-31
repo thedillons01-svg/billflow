@@ -1,5 +1,13 @@
 # SEO log
 
+## 2026-12-31
+**Changed (invisible, master):** llms.txt and llms-full.txt: new quick answer on vendor auto-publish readiness banner (5+ processed invoices, Enable button) and the vendor Inbox/Archived tabs with hold reasons (verified in vendors/[id]/page.tsx and vendor-general-tab.tsx). Sitemap lastModified bumped to 2026-12-31.
+**Visible, waiting on seo/visible (PR #3):** unchanged. No new article (Thursday).
+**Backlog (top):**
+1. Owner: verify site in Google Search Console and submit sitemap.
+2. Owner: merge PR #3, then add both posts to llms.txt and llms-full.txt.
+3. Visible (seo/visible, after PR #3 merges): FAQ on older posts; article on splitting a bill across jobs.
+
 ## 2026-12-30
 **Changed (invisible, master):** llms.txt and llms-full.txt: new quick answer on the notification bell (red unread-error badge, notification list, mark read on click, copy and "Report this problem" email; verified in notification-bell.tsx and dashboard layout). Sitemap lastModified bumped to 2026-12-30.
 **Visible, waiting on seo/visible (PR #3):** unchanged. No new article (Wednesday).
