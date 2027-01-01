@@ -62,7 +62,7 @@ const FAQS = [
   },
   {
     q: 'What if I need more credits mid-month?',
-    a: 'You can top up at any time at $0.38 per credit. Top-ups are available from your account billing page.',
+    a: 'You can top up at any time with a one-time bundle: 50 credits for $20 or 100 credits for $40 ($0.40 per credit). Top-ups are available from your account billing page.',
   },
   {
     q: 'Is there a free trial?',
@@ -79,6 +79,14 @@ const FAQS = [
   {
     q: 'Does Purchasomatic work with QuickBooks Desktop?',
     a: 'Yes. Purchasomatic works with both QuickBooks Online and QuickBooks Desktop. Desktop connects through Intuit\'s Web Connector, which syncs bills every few minutes while QuickBooks Desktop is open.',
+  },
+  {
+    q: 'Is the invoice PDF kept with the bill?',
+    a: 'Yes. In QuickBooks Online the PDF is attached to the bill when it is published. QuickBooks Desktop cannot receive PDF attachments, so there the PDF stays with the bill inside Purchasomatic.',
+  },
+  {
+    q: 'Will bills post to QuickBooks without anyone checking them?',
+    a: 'Only if you turn on auto-publish for a vendor, which becomes available after that vendor has 5 processed invoices. Bills that look unusual are still held for a person to review.',
   },
 ]
 
